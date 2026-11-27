@@ -1,6 +1,6 @@
 # HELENI website
 
-## THE SITE IS CURRENTLY OFFLINE (since 2026-11-13, owner's request)
+## THE SITE IS CURRENTLY OFFLINE (since 2026-11-27, owner's request)
 netlify.toml publishes only `offline/` (a "coming back soon" page). Tell the owner this at the start of a session.
 When the owner says to bring the site back: in netlify.toml set `command = "node build.mjs"` and `publish = "site"`,
 remove the offline note there and here, delete `offline/`, and push to `main`.
